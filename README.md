@@ -4,7 +4,13 @@
 curl -sO https://raw.githubusercontent.com/bitflipkickflip/fedora_postinstall/main/postinstall.sh && bash postinstall.sh
 ```
 * **Automated Package & Repo Setup:** Configures RPM Fusion repos and installs popular applications and drivers:
-  * Discord, Steam, Brave Browser, Jagex Launcher, Prism Launcher, VLC, and Sublime Text (replaces KWrite).
+  * Discord
+  * Steam
+  * Brave Browser
+  * Jagex Launcher
+  * Prism Launcher
+  * VLC
+  * Sublime Text (replaces KWrite).
   * NVIDIA drivers (optional).
 * **Bloatware Removal:** Automatically cleans up pre-installed KDE PIM apps, extra media utilities, games, and Firefox.
 * **Desktop Customization:** Automatically sets up custom Fedora wallpapers and panel layouts (supports Standard 1440p and Ultrawide 1440p).
